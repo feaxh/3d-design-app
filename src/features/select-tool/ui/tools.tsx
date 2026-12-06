@@ -1,4 +1,4 @@
-export const Tools = () => {
+export const SelectTool = () => {
   const tools = [
     { id: 0, name: 'render' },
     { id: 1, name: 'rotation' },
