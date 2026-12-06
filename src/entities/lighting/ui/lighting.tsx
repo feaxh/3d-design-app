@@ -9,7 +9,7 @@ export const Lighting = () => {
   return (
     <div className="flex flex-col gap-8">
       <div className="flex flex-col gap-2">
-        <h2 className="text-lg text-gray-400">Lighting</h2>
+        <h2 className="text-lg font-medium text-gray-400">Lighting</h2>
         <ul className="grid grid-cols-2 gap-4">
           {buttons.map((button) => (
             <li
